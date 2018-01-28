@@ -1,5 +1,3 @@
-# Cross-compiling OCaml Code to Windows
-
 All of this is based on the instructions and infrastructure of the
 [ocaml-cross](https://github.com/ocaml-cross) project.
 
