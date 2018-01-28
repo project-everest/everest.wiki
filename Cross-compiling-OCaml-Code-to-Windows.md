@@ -57,11 +57,10 @@ names. They contain Windows native code object files/libraries; `ocaml-windows`
 is the base system. 
 
 ```
-opam install -y ocaml-windows zarith-windows pprint-windows wasm-windows process-windows fileutils-windows stdint-windows batteries-windows sqlite3-windows menhir-windows fix-windows ctypes-windows ulex-windows yojson-windows
+opam install -y ocaml-windows zarith-windows pprint-windows wasm-windows process-windows fileutils-windows stdint-windows batteries-windows sqlite3-windows menhir-windows fix-windows ctypes-windows ulex-windows yojson-windows sedlex-windows
 ```
 
-**Note**: `ppx_deriving-windows`, `ppx_deriving_yojson-windows`, and
-`sedlex-windows` are not available yet. Contributions welcome!
+**Note**: `ppx_deriving-windows` and `ppx_deriving_yojson-windows` are not available yet. Contributions welcome!
 
 
 ## Cross-compile FStar as a proof of concept
