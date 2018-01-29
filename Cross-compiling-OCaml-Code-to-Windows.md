@@ -46,7 +46,7 @@ opam pin add topkg https://github.com/whitequark/topkg.git
 At the time of writing, these are the packages that are required by Everest.
 
 ```
-opam install -y ocamlfind depext ppx_deriving ppx_deriving_yojson zarith pprint wasm process fileutils stdint batteries sqlite3 menhir fix sedlex ctypes ulex
+opam install -y ocamlfind depext ppx_deriving ppx_deriving_yojson zarith pprint wasm process fileutils stdint batteries sqlite3 menhir fix sedlex ctypes ulex visitors
 ```
 
 
@@ -57,7 +57,7 @@ names. They contain Windows native code object files/libraries; `ocaml-windows`
 is the base system. 
 
 ```
-opam install -y ocaml-windows ocamlfind-windows zarith-windows pprint-windows wasm-windows process-windows fileutils-windows stdint-windows batteries-windows sqlite3-windows menhir-windows fix-windows ctypes-windows ulex-windows yojson-windows sedlex-windows ppx_deriving-windows ppx_deriving_yojson-windows
+opam install -y ocaml-windows ocamlfind-windows zarith-windows pprint-windows wasm-windows process-windows fileutils-windows stdint-windows batteries-windows sqlite3-windows menhir-windows fix-windows ctypes-windows ulex-windows yojson-windows sedlex-windows ppx_deriving-windows ppx_deriving_yojson-windows visitors-windows
 ```
 
 
