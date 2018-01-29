@@ -5,7 +5,7 @@ All of this is based on the instructions and infrastructure of the
 ## Install system packages
 
 ```
-sudo apt-get install gcc-mingw-w64-x86-64 libffi-dev libgmp-dev libsqlite3-dev
+sudo apt-get install gcc-mingw-w64-x86-64 libffi-dev libgmp-dev libsqlite3-dev gawk
 ```
 
 
